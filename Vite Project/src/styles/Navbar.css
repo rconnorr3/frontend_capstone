@@ -1,0 +1,17 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #020617;
+}
+
+.logo {
+  font-weight: 700;
+}
+
+.links a {
+  margin-left: 1rem;
+  color: #e5e7eb;
+  text-decoration: none;
+}
